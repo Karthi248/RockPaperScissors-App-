@@ -5,8 +5,11 @@ A lightweight, interactive mobile game built with MIT App Inventor. Challenge th
 Features
 
 • Classic Gameplay: Choose between Rock, Paper, or Scissors to compete against randomized computer moves.
+
 • Live Score Tracking: Automatically updates your wins and total rounds played in real time.
+
 • Instant Feedback: Displays both players' choices and immediately announces win, loss, or draw results.
+
 • Quick Reset: Includes a dedicated Play Again button to clear the scoreboard and start a fresh match.
 
 Getting Started
