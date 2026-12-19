@@ -1,6 +1,6 @@
 Rock Paper Scissors – MIT App Inventor
 
-A lightweight, interactive mobile game built with MIT App Inventor. Challenge the computer in a classic game of Rock, Paper, Scissors featuring real-time score tracking and instant round resets.
+A lightweight , interactive mobile game built with MIT App Inventor. Challenge the computer in a classic game of Rock, Paper, Scissors featuring real-time score tracking and instant round resets.
 
 Features
 
